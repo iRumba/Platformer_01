@@ -1,0 +1,41 @@
+# Godot Engine
+.godot/
+*.import
+*.csproj
+*.cs
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.pidb.meta
+*.csproj.meta
+*.sln.meta
+*.suo.meta
+
+# IDE
+.metadata
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Builds
+bin/
+obj/
+Temp/
+Build/
+
+# Logs
+*.log
+
+# Cache
+.cache/
+*.cache

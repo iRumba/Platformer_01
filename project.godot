@@ -1,0 +1,27 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Platformer_01"
+run/main_scene="uid://yj06b8wes4r"
+config/features=PackedStringArray("4.6")
+config/icon="res://assets/icon.svg"
+
+[layer_names]
+
+2d_physics/layer_1="player_hitbox"
+2d_physics/layer_2="ground"
+2d_physics/layer_3="bonuses"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

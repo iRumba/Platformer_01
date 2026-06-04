@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://b78joxrr4vs0l"]
+
+[ext_resource type="Script" uid="uid://dcc2i801p6qy6" path="res://scenes/coin.gd" id="1_rwqht"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_kahox"]
+load_path = "res://.godot/imported/Tiles.png-606650b3698afd99ea52e71152f0494f.ctex"
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_rwqht"]
+radius = 16.0
+
+[node name="Coin" type="Area2D" unique_id=208981227]
+collision_layer = 4
+script = ExtResource("1_rwqht")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1536686358]
+texture = SubResource("CompressedTexture2D_kahox")
+region_enabled = true
+region_rect = Rect2(64, 0, 32, 32)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1907604918]
+shape = SubResource("CircleShape2D_rwqht")
